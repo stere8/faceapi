@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Environments
+.env
+.venv/
+venv/
+env/
+*.env
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDEs / Editors
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Logs and data
+*.log
+*.sqlite3
+*.db
+*.pkl
+*.bak
+
+# Pytest / Coverage
+.cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Docker
+docker-compose.override.yml
+.dockerignore
+
+# Mypy / Ruff / Others
+.mypy_cache/
+.ruff_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# System / Misc
+Thumbs.db
